@@ -69,7 +69,7 @@ No. A monitored number or a well-run request form can be enough. Consider live b
 
 ### What should I give a web designer before asking for a quote?
 
-Send your existing website if you have one, a list of services and practitioners, locations and appointment languages, how you handle first contact today, and what you want to improve. Do not send patient information. Ask each designer to list what their quote includes: who owns the domain, what staff can update themselves, what support is included and which tools cost extra. List content writing, translation, redirects from an old website and calendar integration separately so you can compare like with like.
+Send your existing website if you have one, a list of services and practitioners, locations and appointment languages, how you handle first contact today, and what you want to improve. Do not send patient information. Ask each designer to list what their quote includes: who owns the domain, what staff can update themselves, what support is included and which tools cost extra. List content writing, translation, redirects from an old website and calendar integration separately so you can compare like with like. For a budget breakdown and recurring expenses, see our [clinic website cost guide](/blog/clinic-website-cost-private-practice).
 
 ## Planning a website for a psychology or therapy practice?
 
