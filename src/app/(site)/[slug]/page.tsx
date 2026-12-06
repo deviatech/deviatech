@@ -154,6 +154,15 @@ export default async function CommercialPage({
               {page.pricingGuide.label}
             </Link>
           )}
+          {page.slug === "shopify-development-lahore" && (
+            <p className="mt-3 font-body text-sm leading-6 text-ink-soft">
+              Before requesting a quote, check what your store needs for cash on delivery, online payments, and tracking. Read the{" "}
+              <Link href="/blog/shopify-cod-payments-meta-pixel-checklist" className="text-accent-rust underline">
+                Shopify launch checklist for Pakistan
+              </Link>
+              .
+            </p>
+          )}
         </div>
       </div>
 
