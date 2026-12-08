@@ -2,7 +2,7 @@
 title: "Shopify COD, payments and Meta Pixel checklist for Pakistan"
 metaTitle: "Shopify COD & Meta Pixel checklist (Pakistan)"
 date: "2026-08-05"
-updated: "2026-08-15"
+updated: "2026-12-08"
 excerpt: "The pre-launch checklist we run on Pakistani Shopify stores: COD operations, payment testing, shipping rules, Meta Pixel events and mobile checkout."
 tags: ["shopify", "pakistan", "cod", "payments", "meta-pixel", "launch"]
 faqs:
@@ -27,6 +27,8 @@ The COD order never reaches the person packing boxes. The shipping policy descri
 So we work through this list instead. It comes from our ecommerce projects, not from a theme setup guide, and it's worth finishing before you spend a rupee on ads.
 
 ## The short version
+
+Test checkout completion and payment collection separately. A cash-on-delivery order can complete checkout while still unpaid in Shopify.
 
 | Area | What to verify | Who owns it after launch |
 |---|---|---|
@@ -79,9 +81,11 @@ Installing the pixel is not the same as measuring the store. Verify the events i
 | ViewContent | Opening a product page | Missing product ID or value |
 | AddToCart | Adding a variant, not just a default product | Event not firing on variant selection |
 | InitiateCheckout | Starting checkout on a phone | Event lost on a redirect to a payment provider |
-| Purchase | Completing one real paid order and one failed one | Purchase firing on a failed payment, or missing order value |
+| Purchase | Compare a completed online payment, a decline that leaves checkout incomplete, and a completed COD checkout | Duplicate or missing events for the outcomes you intend to count, or a missing order value |
 
-The usual culprits are duplicate page views, a purchase event that fires before payment actually succeeds, and a checkout that hands Meta too little information to match the conversion. Keep a short test record with the product, order status, event name and timestamp, so you can prove what was working on launch day when the numbers look strange in week three.
+Shopify’s [`checkout_completed` event](https://shopify.dev/docs/api/web-pixels-api/standard-events/checkout_completed) records checkout completion. It does not tell you whether cash was collected. For a [manual payment such as COD](https://help.shopify.com/en/manual/payments/manual-payments), check that the order stays unpaid until your team receives the money and marks it paid. Check separately in Meta Events Manager what your integration records for each scenario. Keep a short record of the checkout outcome, Shopify payment status, Meta event and timestamp.
+
+[Shopify test mode does not simulate COD](https://help.shopify.com/en/manual/checkout-settings/test-orders/processing-test-order). If you need to test COD end to end, arrange a controlled real order with the people who handle dispatch.
 
 ## 5. Give WhatsApp and missed calls a named owner
 
@@ -117,4 +121,4 @@ For the build side in more detail, see [Shopify store development cost in Pakist
 
 None of this is difficult. It's just easy to skip when you're excited to launch, which is exactly why we treat it as a checklist rather than a memory test. The [Ala Gallery case study](/case-studies/ala-gallery-ecommerce) shows the kind of local store this work is built around, and [moving from Instagram to an online store](/blog/instagram-to-online-store-pakistan) covers the decision that usually comes before this checklist does.
 
-Want someone to run it with you? See our [Shopify development service in Lahore](/shopify-development-lahore) or [send us your store URL](/contact). We normally reply within one business day.
+Want help preparing your store for launch? See our [Shopify development service in Lahore](/shopify-development-lahore), or [use the project enquiry form](/contact). Choose “Shopify store” and paste your store or catalog link in “What are you building?” if you have one.
