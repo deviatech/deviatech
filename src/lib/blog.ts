@@ -67,7 +67,7 @@ export interface BlogPost extends BlogPostMeta {
   html: string;
 }
 
-function readSlugs(): string[] {
+export function getPublishedBlogSlugs(): string[] {
   if (!fs.existsSync(BLOG_DIR)) return [];
   return fs
     .readdirSync(BLOG_DIR)
@@ -76,13 +76,13 @@ function readSlugs(): string[] {
 }
 
 export function publishedArticle(value: unknown): string | undefined {
-  return typeof value === "string" && value.length <= 160 && readSlugs().includes(value)
+  return typeof value === "string" && value.length <= 160 && getPublishedBlogSlugs().includes(value)
     ? value
     : undefined;
 }
 
 export function getAllPosts(): BlogPostMeta[] {
-  return readSlugs()
+  return getPublishedBlogSlugs()
     .map((slug) => {
       const raw = fs.readFileSync(path.join(BLOG_DIR, `${slug}.md`), "utf-8");
       const { data } = matter(raw);

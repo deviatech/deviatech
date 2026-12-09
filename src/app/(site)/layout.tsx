@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { getPublishedBlogSlugs } from "@/lib/blog";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import BlueprintGrid from "@/components/layout/BlueprintGrid";
@@ -74,6 +75,7 @@ const organization = {
 };
 
 export default function SiteLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  const publishedSlugs = getPublishedBlogSlugs();
   return (
     <>
       <JsonLd data={{
@@ -96,13 +98,13 @@ export default function SiteLayout({ children }: Readonly<{ children: React.Reac
         its own root element.
       */}
       <div data-site-shell dir="ltr">
-        <Header />
+        <Header publishedSlugs={publishedSlugs} />
       </div>
       <main tabIndex={-1}>{children}</main>
       <div data-site-shell dir="ltr">
         <Footer analyticsControls={<DeferredAnalytics {...analyticsSiteData} />} />
       </div>
-      <StickyWhatsApp />
+      <StickyWhatsApp publishedSlugs={publishedSlugs} />
     </>
   );
 }

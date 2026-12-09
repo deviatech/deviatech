@@ -12,8 +12,7 @@ import {
   LuMenu,
   LuX,
 } from "react-icons/lu";
-import { buildWhatsAppLink } from "@/lib/whatsapp";
-import { site } from "@/content/site";
+import { useArticleWhatsApp } from "@/lib/use-article-whatsapp";
 import { WhatsAppIcon } from "@/components/ui/SocialIcons";
 
 const navLinks = [
@@ -25,7 +24,8 @@ const navLinks = [
   { label: "Contact", href: "/contact", icon: LuMail },
 ];
 
-export default function Header() {
+export default function Header({ publishedSlugs }: { publishedSlugs: string[] }) {
+  const whatsappHref = useArticleWhatsApp(publishedSlugs);
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
@@ -72,7 +72,7 @@ export default function Header() {
           ))}
         </nav>
         <Link
-          href={buildWhatsAppLink(site.whatsappDefaultMessage)}
+          href={whatsappHref}
           target="_blank"
           rel="noopener noreferrer"
           data-ga-event="whatsapp_click"
