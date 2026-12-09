@@ -109,7 +109,7 @@ export const commercialPages: CommercialPage[] = [
       label: "See what affects the cost and timeline of an MVP in Pakistan",
     },
     portfolioSlug: "cvilo-ai-resume-builder",
-    proof: "Cvilo is an AI-powered resume builder built as a product experience rather than a marketing-only website.",
+    proof: "For CVilo, we connected a responsive resume editor to a Go backend and integrated AI-assisted writing into the editing workflow.",
     cta: "Plan your MVP",
     faqs: [
       { question: "How do you decide what goes into an MVP?", answer: "We start with the one assumption the product needs to prove and keep only the flows that help answer it." },
@@ -181,7 +181,7 @@ export const commercialPages: CommercialPage[] = [
     timeline: "Onboarding can begin within an agreed start window; the first delivery cycle is planned around your codebase and backlog.",
     pricing: "Pricing depends on seniority, weekly capacity, engagement length, technical ownership, and the level of product involvement required.",
     portfolioSlug: "cvilo-ai-resume-builder",
-    proof: "Cvilo demonstrates DeviaTech's experience building a product with Next.js and React alongside a Go backend and AI capabilities.",
+    proof: "CVilo demonstrates DeviaTech's experience building a product with Next.js and React alongside a Go backend and AI capabilities.",
     cta: "Discuss team extension",
     faqs: [
       { question: "Will we communicate directly with the developers?", answer: "Yes. We keep communication direct and provide regular progress updates rather than hiding delivery behind an account layer." },

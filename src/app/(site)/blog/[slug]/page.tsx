@@ -4,6 +4,8 @@ import Link from "next/link";
 import SheetFrame from "@/components/ui/SheetFrame";
 import { getAllPosts, getPostBySlug } from "@/lib/blog";
 import { site } from "@/content/site";
+import { blogTopicFor, blogTopics } from "@/content/blog-topics";
+import { organizationId } from "@/lib/site-entities";
 
 function articleImage(post: { slug: string; title: string; image?: string; imageAlt?: string }) {
   return {
@@ -60,6 +62,9 @@ export default async function BlogPostPage({
   const post = getPostBySlug(slug);
   if (!post) notFound();
 
+  const topicId = blogTopicFor(post.tags);
+  const topic = blogTopics[topicId];
+  const image = articleImage(post);
   const articleJsonLd = {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
@@ -69,11 +74,13 @@ export default async function BlogPostPage({
     dateModified: post.updated ?? post.date,
     author: {
       "@type": "Organization",
+      "@id": organizationId,
       name: site.name,
       url: site.url,
     },
     publisher: {
       "@type": "Organization",
+      "@id": organizationId,
       name: site.name,
       url: site.url,
       logo: {
@@ -81,7 +88,7 @@ export default async function BlogPostPage({
         url: `${site.url}/logo/icon-512.png`,
       },
     },
-    image: articleImage(post),
+    image: { "@type": "ImageObject", url: image.url, width: image.width, height: image.height },
     mainEntityOfPage: `${site.url}/blog/${post.slug}`,
     url: `${site.url}/blog/${post.slug}`,
   };
@@ -125,13 +132,14 @@ export default async function BlogPostPage({
         />
       )}
       <Link
-        href="/blog"
+        href={`/blog#${topicId}`}
         className="font-mono text-xs text-ink-soft hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-amber"
       >
-        ← Back to blog
+        ← {topic.title}
       </Link>
       <p className="mt-6 font-mono text-xs text-accent-rust">
-        <time dateTime={post.date}>{post.date}</time>
+        By <Link href="/about" className="underline underline-offset-2">{site.name}</Link>
+        {" · "}<time dateTime={post.date}>{post.date}</time>
         {post.updated && post.updated !== post.date && (
           <span className="text-ink-soft"> · updated <time dateTime={post.updated}>{post.updated}</time></span>
         )}
@@ -182,29 +190,18 @@ export default async function BlogPostPage({
           </Link>
         </aside>
       )}
-      {/* The clinic checklist has its own preview CTA in the article. */}
-      {!post.articleCta && post.slug !== "clinic-website-checklist-private-practice" &&
-        post.slug !== "clinic-website-cost-private-practice" && (
-        <aside className="mt-12 border-t border-line-grid pt-8">
-          <p className="font-mono text-xs tracking-wide text-ink-soft">NEXT STEP</p>
-          <h2 className="mt-2 font-display text-xl font-semibold text-ink">
-            Have a store or product to launch?
+      {!post.articleCta && (topicId === "shopify" || topicId === "private-practice") &&
+        post.slug !== "clinic-website-cost-private-practice" && post.slug !== "clinic-website-checklist-private-practice" && (
+        <nav aria-label="Related services and examples" className="mt-12 border-t border-line-grid pt-8">
+          <h2 className="font-display text-xl font-semibold text-ink">
+            {topicId === "shopify" ? "Explore a Shopify store build" : "Explore a private practice website build"}
           </h2>
-          <p className="mt-2 max-w-xl font-body text-ink-soft">
-            See how DeviaTech can help with a Shopify store or a focused MVP in Lahore.
-          </p>
-          <div className="mt-4 flex flex-wrap gap-4 font-body text-sm">
-            <Link className="text-accent-rust underline" href="/shopify-development-lahore">
-              Shopify development
-            </Link>
-            <Link className="text-accent-rust underline" href="/mvp-development">
-              MVP development
-            </Link>
-            <Link className="text-accent-rust underline" href="/contact">
-              Start a conversation
-            </Link>
-          </div>
-        </aside>
+          <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-3 font-body text-sm">
+            {topic.links.map(({ href, label }) => (
+              <li key={href}><Link href={href} className="text-accent-rust underline underline-offset-4">{label}</Link></li>
+            ))}
+          </ul>
+        </nav>
       )}
     </SheetFrame>
   );

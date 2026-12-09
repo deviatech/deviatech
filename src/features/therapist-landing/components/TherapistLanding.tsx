@@ -1,5 +1,4 @@
 import Link from "next/link";
-import localFont from "next/font/local";
 import { getTemplate } from "@/features/templates/catalog";
 import type { TherapistLandingContent } from "../content/types";
 import LandingHero from "./LandingHero";
@@ -13,35 +12,10 @@ import LandingFaq from "./LandingFaq";
 import PreviewRequestForm from "./PreviewRequestForm";
 import styles from "../therapistLanding.module.css";
 
-const fraunces = localFont({
-  src: "../../../fonts/fraunces.woff2",
-  weight: "100 900",
-  variable: "--font-tl-display",
-  display: "swap",
-});
-
-const inter = localFont({
-  src: "../../../fonts/inter.woff2",
-  weight: "100 900",
-  variable: "--font-tl-body",
-  display: "swap",
-});
-
-const vazirmatn = localFont({
-  src: "../../../fonts/vazirmatn.woff2",
-  weight: "100 900",
-  variable: "--font-tl-persian",
-  display: "swap",
-});
-
-const notoSansArabic = localFont({
-  src: "../../../fonts/notosansarabic.woff2",
-  weight: "100 900",
-  variable: "--font-tl-urdu",
-  display: "swap",
-});
-
-export default function TherapistLanding({ content }: { content: TherapistLandingContent }) {
+export default function TherapistLanding({ content, fontClassName }: {
+  content: TherapistLandingContent;
+  fontClassName: string;
+}) {
   const childPsychologyDemo = content.locale === "en"
     ? getTemplate("little-fieldnotes")?.variants.find((variant) => variant.featured)?.demoUrl
     : undefined;
@@ -52,7 +26,7 @@ export default function TherapistLanding({ content }: { content: TherapistLandin
       data-locale={content.locale}
       lang={content.locale}
       dir={content.dir}
-      className={`${styles.root} ${fraunces.variable} ${inter.variable} ${vazirmatn.variable} ${notoSansArabic.variable}`}
+      className={`${styles.root} ${fontClassName}`}
     >
       <LandingHero content={content} />
       <TrustBar content={content} />

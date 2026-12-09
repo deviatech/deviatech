@@ -5,6 +5,7 @@ import SheetFrame from "@/components/ui/SheetFrame";
 import { caseStudies, getCaseStudyBySlug } from "@/content/case-studies";
 import { commercialPages } from "@/content/commercial-pages";
 import { site } from "@/content/site";
+import { organizationId } from "@/lib/site-entities";
 import Button from "@/components/ui/Button";
 import { buildWhatsAppLink } from "@/lib/whatsapp";
 
@@ -51,7 +52,8 @@ export default async function CaseStudyPage({
     "@type": "CreativeWork",
     name: caseStudy.title,
     description: caseStudy.summary,
-    creator: { "@type": "Organization", name: site.name, url: site.url },
+    creator: { "@type": "Organization", "@id": organizationId, name: site.name, url: site.url },
+    about: { "@type": "Thing", name: caseStudy.name, url: caseStudy.link },
     url: `${site.url}/case-studies/${caseStudy.slug}`,
   };
 
@@ -105,17 +107,17 @@ export default async function CaseStudyPage({
       <div className="mt-14 max-w-3xl border-t border-line-grid pt-12">
         <h2 className="font-display text-2xl font-semibold text-ink">Result</h2>
         <p className="mt-4 font-body leading-8 text-ink-soft">{caseStudy.result}</p>
+        {caseStudy.link && (
+          <a href={caseStudy.link} target="_blank" rel="noopener noreferrer" className="mt-6 inline-block font-body text-sm text-accent-rust underline">
+            Visit {caseStudy.name}
+          </a>
+        )}
       </div>
       <div className="mt-14 border-t border-line-grid pt-8">
         <p className="font-mono text-xs tracking-wide text-ink-soft">TECHNOLOGY</p>
         <div className="mt-4 flex flex-wrap gap-3">
           {caseStudy.stack.map((item) => <span key={item} className="font-mono text-sm text-accent-rust">{item}</span>)}
         </div>
-        {caseStudy.link && (
-          <a href={caseStudy.link} target="_blank" rel="noopener noreferrer" className="mt-6 inline-block font-body text-sm text-accent-rust underline">
-            Visit {caseStudy.name}
-          </a>
-        )}
       </div>
       <div className="mt-14 border-t border-line-grid pt-8">
         <h2 className="font-display text-2xl font-semibold text-ink">Working on something similar?</h2>
