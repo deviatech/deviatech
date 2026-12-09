@@ -1,7 +1,15 @@
+import localFont from "next/font/local";
 import type { Metadata } from "next";
 import TherapistLanding from "@/features/therapist-landing/components/TherapistLanding";
 import { fa } from "@/features/therapist-landing/content/fa";
 import { therapistLandingJsonLd, therapistLandingMetadata } from "@/features/therapist-landing/lib/seo";
+
+const vazirmatn = localFont({
+  src: "../../../../fonts/vazirmatn.woff2",
+  weight: "100 900",
+  variable: "--font-tl-persian",
+  display: "swap",
+});
 
 export const metadata: Metadata = therapistLandingMetadata(fa);
 
@@ -15,7 +23,7 @@ export default function TherapistWebsiteDesignFaPage() {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
         />
       ))}
-      <TherapistLanding content={fa} />
+      <TherapistLanding content={fa} fontClassName={vazirmatn.variable} />
     </>
   );
 }
