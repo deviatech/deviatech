@@ -1,9 +1,10 @@
 ---
-title: "Shopify COD, payments and Meta Pixel checklist for Pakistan"
-metaTitle: "Shopify COD & Meta Pixel checklist (Pakistan)"
+title: "How to test Shopify COD, payments and purchase tracking in Pakistan"
+metaTitle: "Shopify COD launch checklist for Pakistan"
+excerpt: "Run a mobile test order from checkout to courier handoff. Check what happens when cash is collected, delivery fails or an order is cancelled."
+articleCta: true
+updated: "2026-12-09"
 date: "2026-08-05"
-updated: "2026-12-08"
-excerpt: "The pre-launch checklist we run on Pakistani Shopify stores: COD operations, payment testing, shipping rules, Meta Pixel events and mobile checkout."
 tags: ["shopify", "pakistan", "cod", "payments", "meta-pixel", "launch"]
 faqs:
   - question: "Is COD enough for a Pakistani Shopify store?"
@@ -20,11 +21,28 @@ faqs:
     answer: "One to two days on a finished store. A live order over mobile data, a real COD confirmation call, a dispatch, a returns scenario, and an event check in Meta Events Manager. That's far cheaper than diagnosing the same problems with ad spend running."
 ---
 
+Before accepting a Shopify build in Pakistan, run one cash-on-delivery order from a customer’s phone through packing, delivery and reconciliation. Then rehearse the same order failing. Agree what the team and its reporting should show at each step.
+
 Every Shopify launch we work on ends with an operational check before the password page comes off. In Pakistan, a store can look completely finished while the actual buying journey is broken underneath it.
 
 The COD order never reaches the person packing boxes. The shipping policy describes a courier workflow nobody uses. Meta records a page view and misses the purchase. None of that shows up in a design review.
 
 So we work through this list instead. It comes from our ecommerce projects, not from a theme setup guide, and it's worth finishing before you spend a rupee on ads.
+
+## A sign-off sheet for a COD order
+
+Imagine a merchant in Lahore preparing a test parcel. Staff use an agreed test item and control the contact details. If a courier or payment provider would charge for the test, agree the cost and test method before placing it.
+
+| At this point | Ask the owner to show | Keep as evidence |
+|---|---|---|
+| Checkout completed | Payment terms and the delivery charge the customer saw | Order reference and expected total |
+| Order confirmed | Who called or messaged and what happens if no one responds | Confirmation outcome available to the packer |
+| Parcel returned undelivered | Where staff record the return and who checks the stock | One returned parcel traceable to one order |
+| Courier remitted the cash | How staff match the remittance with the delivered order | Expected and received amounts with any deduction explained |
+
+A purchase event at checkout answers a different question from cash received. Ask whoever runs advertising to show when the event fires, then ask finance to show when the same order becomes collected revenue. Record both definitions beside the launch report. Shopify describes how manual payments are handled in its [manual payment guidance](https://help.shopify.com/en/manual/payments/manual-payments).
+
+If the merchant can complete the order but staff need a developer to reconcile the return, leave that item open at handover. The practical fix may be clearer staff instructions, an agreed export or an integration. Get each option priced against the same example.
 
 ## The short version
 
@@ -121,4 +139,4 @@ For the build side in more detail, see [Shopify store development cost in Pakist
 
 None of this is difficult. It's just easy to skip when you're excited to launch, which is exactly why we treat it as a checklist rather than a memory test. The [Ala Gallery case study](/case-studies/ala-gallery-ecommerce) shows the kind of local store this work is built around, and [moving from Instagram to an online store](/blog/instagram-to-online-store-pakistan) covers the decision that usually comes before this checklist does.
 
-Want help preparing your store for launch? See our [Shopify development service in Lahore](/shopify-development-lahore), or [use the project enquiry form](/contact). Choose “Shopify store” and paste your store or catalog link in “What are you building?” if you have one.
+Want help preparing your store for launch? See our [Shopify development service in Lahore](/shopify-development-lahore?article=shopify-cod-payments-meta-pixel-checklist), or [use the project enquiry form](/contact?article=shopify-cod-payments-meta-pixel-checklist). Choose “Shopify store” and paste your store or catalog link in “What are you building?” if you have one.
