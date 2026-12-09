@@ -35,7 +35,7 @@ const clickEvents = new Set([
   "service_cta_click", "concept_demo_click", "therapist_whatsapp_click",
   "language_switch_click", "free_preview_cta_click", "package_cta_click",
 ]);
-const contactEvents = new Set(["form_start", "form_submit", "consultation_booked"]);
+const contactEvents = new Set(["form_start", "form_submit"]);
 const previewEvents = new Set(["lead_form_start", "lead_form_submit", "lead_form_error"]);
 
 export function isAnalyticsHost() {

@@ -1,0 +1,48 @@
+name: Publish editorial calendar
+on:
+  schedule:
+    - cron: '47 8 * 12,1,2,3 *'
+  workflow_dispatch:
+
+concurrency:
+  group: editorial-publication
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Check campaign window
+        id: window
+        run: |
+          if [[ "$(date -u +%F)" < "2027-03-11" ]]; then echo "active=true" >> "$GITHUB_OUTPUT"; fi
+      - name: Promote due revisions
+        if: steps.window.outputs.active == 'true'
+        env:
+          EDITORIAL_DRAFTS: ${{ secrets.EDITORIAL_DRAFTS_2026_12 }}
+        run: |
+          python3 scripts/editorial.py publish
+          if ! git diff --quiet -- editorial/published.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -- src/content/blog editorial/published.json
+            git commit -m "Publish due editorial revisions"
+            git push origin HEAD:main
+          fi
+      - name: Deploy if the live revision differs
+        if: steps.window.outputs.active == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! python3 scripts/editorial.py verify; then
+            gh workflow run deploy.yml --ref main
+            python3 scripts/editorial.py verify 45
+          fi

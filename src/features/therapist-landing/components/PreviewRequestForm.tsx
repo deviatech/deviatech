@@ -68,6 +68,7 @@ export default function PreviewRequestForm({ content }: { content: TherapistLand
     setStatus("submitting");
 
     const payload = {
+      article: new URLSearchParams(window.location.search).get("article"),
       source: `therapist-website-design-${content.locale}`,
       locale: content.locale,
       fullName: String(data.get("fullName") ?? ""),
