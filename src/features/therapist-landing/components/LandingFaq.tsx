@@ -39,9 +39,9 @@ export default function LandingFaq({ content }: { content: TherapistLandingConte
           <ul className="mt-3 list-disc space-y-2 ps-5 text-sm text-[var(--tl-text-body)]">
             {content.faq.resources.map(({ href, label }) => (
               <li key={href}>
-                <Link href={href} className="underline underline-offset-4 hover:text-[var(--tl-primary)]">
+                <a href={href} className="underline underline-offset-4 hover:text-[var(--tl-primary)]">
                   {label}
-                </Link>
+                </a>
               </li>
             ))}
           </ul>

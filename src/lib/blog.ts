@@ -50,6 +50,7 @@ export interface BlogPostMeta {
   title: string;
   /** Short <title> tag text. Falls back to `title` when absent. */
   metaTitle?: string;
+  buyerService?: string;
   date: string;
   /** Last content update. Falls back to `date` when absent. */
   updated?: string;
@@ -66,7 +67,7 @@ export interface BlogPost extends BlogPostMeta {
   html: string;
 }
 
-function readSlugs(): string[] {
+export function getPublishedBlogSlugs(): string[] {
   if (!fs.existsSync(BLOG_DIR)) return [];
   return fs
     .readdirSync(BLOG_DIR)
@@ -75,19 +76,20 @@ function readSlugs(): string[] {
 }
 
 export function publishedArticle(value: unknown): string | undefined {
-  return typeof value === "string" && value.length <= 160 && readSlugs().includes(value)
+  return typeof value === "string" && value.length <= 160 && getPublishedBlogSlugs().includes(value)
     ? value
     : undefined;
 }
 
 export function getAllPosts(): BlogPostMeta[] {
-  return readSlugs()
+  return getPublishedBlogSlugs()
     .map((slug) => {
       const raw = fs.readFileSync(path.join(BLOG_DIR, `${slug}.md`), "utf-8");
       const { data } = matter(raw);
       return {
         slug,
         title: data.title ?? slug,
+        buyerService: data.buyerService,
         metaTitle: data.metaTitle,
         date: data.date ?? "",
         updated: data.updated,
@@ -101,6 +103,12 @@ export function getAllPosts(): BlogPostMeta[] {
     .sort((a, b) => (b.updated ?? b.date).localeCompare(a.updated ?? a.date) || a.slug.localeCompare(b.slug));
 }
 
+export function getBuyerGuideLinks(service: string) {
+  return getAllPosts()
+    .filter((post) => post.buyerService === service)
+    .map((post) => ({ label: post.title, href: `/blog/${post.slug}` }));
+}
+
 export function getPostBySlug(slug: string): BlogPost | null {
   const filePath = path.join(BLOG_DIR, `${slug}.md`);
   if (!fs.existsSync(filePath)) return null;
@@ -109,6 +117,7 @@ export function getPostBySlug(slug: string): BlogPost | null {
   return {
     slug,
     title: data.title ?? slug,
+    buyerService: data.buyerService,
     metaTitle: data.metaTitle,
     date: data.date ?? "",
     updated: data.updated,

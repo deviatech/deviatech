@@ -7,7 +7,7 @@ import { commercialPages, getCommercialPageBySlug } from "@/content/commercial-p
 import { getCaseStudyBySlug } from "@/content/case-studies";
 import { buildWhatsAppLink } from "@/lib/whatsapp";
 import { organizationId } from "@/lib/site-entities";
-import { publishedArticle } from "@/lib/blog";
+import { getBuyerGuideLinks, publishedArticle } from "@/lib/blog";
 import { site } from "@/content/site";
 
 export function generateStaticParams() {
@@ -47,6 +47,7 @@ export default async function CommercialPage({
   const { slug } = await params;
   const page = getCommercialPageBySlug(slug);
   if (!page) notFound();
+  const buyerGuides = getBuyerGuideLinks(slug);
   const portfolio = getCaseStudyBySlug(page.portfolioSlug);
   const article = publishedArticle((await searchParams).article);
   const message = page.whatsappMessage ?? `Hi DeviaTech, I want to talk about ${page.name}.`;
@@ -165,6 +166,17 @@ export default async function CommercialPage({
           <h2 className="font-display text-2xl font-semibold">Try a Shopify store before you commission one</h2>
           <p className="mt-4 max-w-2xl leading-7 text-ink-soft">Explore Silt &amp; Slip, our ceramics store concept. Choose a size, edit your bag and compare Lahore delivery with pickup in a sample order.</p>
           <Link className="mt-4 inline-block text-accent-rust underline" href="/shopify-store-demo">Explore the Silt &amp; Slip store demo</Link>
+        </section>
+      )}
+
+      {buyerGuides.length > 0 && (
+        <section className="mt-16 border-t border-line-grid pt-12">
+          <h2 className="font-display text-2xl font-semibold">Before requesting a quote</h2>
+          <ul className="mt-4 list-disc space-y-3 pl-5">
+            {buyerGuides.map(({ href, label }) => (
+              <li key={href}><a className="text-accent-rust underline" href={href}>{label}</a></li>
+            ))}
+          </ul>
         </section>
       )}
 

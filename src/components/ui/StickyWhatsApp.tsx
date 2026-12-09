@@ -1,11 +1,13 @@
-import { buildWhatsAppLink } from "@/lib/whatsapp";
-import { site } from "@/content/site";
+"use client";
+
+import { useArticleWhatsApp } from "@/lib/use-article-whatsapp";
 import { WhatsAppIcon } from "@/components/ui/SocialIcons";
 
-export default function StickyWhatsApp() {
+export default function StickyWhatsApp({ publishedSlugs }: { publishedSlugs: string[] }) {
+  const whatsappHref = useArticleWhatsApp(publishedSlugs);
   return (
     <a
-      href={buildWhatsAppLink(site.whatsappDefaultMessage)}
+      href={whatsappHref}
       target="_blank"
       rel="noopener noreferrer"
       data-ga-event="whatsapp_click"

@@ -7,11 +7,25 @@
     "excerptHash": "c812469d47d170d98f7cdcdd44fe0fd21c3f4f6172a6a760929087ba40771c21"
   },
   {
+    "slug": "therapist-website-template-or-custom-design",
+    "release": "2026-12-09T19:56:00Z",
+    "before": null,
+    "after": "d3d146b8fb61ada1052b88f2be71f7f36807a8415f2c79e8d4f39f4bf9f62f1e",
+    "excerptHash": "e3237f6970e5d8583f9c50752c1e9d8798b698f8a5d7e3cf101998d9610422e3"
+  },
+  {
     "slug": "clinic-appointment-request-vs-online-booking",
     "release": "2026-12-16T08:47:00Z",
     "before": "23dbd1b23c268c427135025d9131e33ac8f5a30ad2c12e73ac8b2340b320055f",
     "after": "116e3817863bb4ed13d6e1c5c23a5e812e762fd34d2f9958363021fffe4bf5f5",
     "excerptHash": "5fdab25fcf50309223d1240cee129522a4af9e83a1a1c8a4bd7eac405fd8bf34"
+  },
+  {
+    "slug": "shopify-theme-section-or-app",
+    "release": "2026-12-18T08:47:00Z",
+    "before": null,
+    "after": "bc6aff94ff1f8c8525ecd0f65116a48783d53d76505a83c9916dc9f9334c62ce",
+    "excerptHash": "a2e5a77fdb33eac746bdd5ae578f96fb077e11a5253bc00aab8169e2b332574c"
   },
   {
     "slug": "shopify-product-variants-catalogue-brief",
@@ -35,6 +49,13 @@
     "excerptHash": "82480db1ce9ddf0eaabbfd5eb19867ddcde3215ec641e85c2d086789df2a295a"
   },
   {
+    "slug": "child-psychologist-website-parent-enquiry",
+    "release": "2027-01-08T08:47:00Z",
+    "before": null,
+    "after": "446ee3ab4038e986596ac078788704116f9381195e4ba57eee760dd41bb98f20",
+    "excerptHash": "fe86c03e86357c96fada648db94795b0b5293354dfb97da03b26fc6b40be98ef"
+  },
+  {
     "slug": "shopify-cod-payments-meta-pixel-checklist",
     "release": "2027-01-13T08:47:00Z",
     "before": "9ef9b5c0dce6435e234bc635b34bcd7bb76e427481bfa70076e9d5eaf85c5434",
@@ -47,6 +68,13 @@
     "before": null,
     "after": "a62ec71773d8aabc7f9a8df3152c90b1442164daa8f08c0124deb33181d02eaf",
     "excerptHash": "780ffbf9ec9543f0a6342e5219ea402aab9964f8c90020bde868345b6ebf311e"
+  },
+  {
+    "slug": "shopify-store-pickup-lahore",
+    "release": "2027-01-22T08:47:00Z",
+    "before": null,
+    "after": "d4882734a8ab5cf950a263588b0e6b9c1eee8d0246626494b782b43c002c8aa1",
+    "excerptHash": "cf871a4815c0e5678734911d4abc1f13c13b4be8067e21c911bf1ddea0252699"
   },
   {
     "slug": "shopify-store-development-cost-pakistan",
@@ -63,6 +91,13 @@
     "excerptHash": "25e9298c2c8308920721fa4bb1ff9fc36d632488113b2a2ada408e07038ccc01"
   },
   {
+    "slug": "spreadsheet-to-web-app-pilot",
+    "release": "2027-02-05T08:47:00Z",
+    "before": null,
+    "after": "41a6ee58b7a2526b87919dd1cf36fd67a8fa9352cb2e8a3e8bf68cb23c7fa29c",
+    "excerptHash": "31f354dcaf9298126cd7f68f21d28237d7955a7e6ec125b45cb5924c00565469"
+  },
+  {
     "slug": "web-app-pilot-handover",
     "release": "2027-02-10T08:47:00Z",
     "before": null,
@@ -75,6 +110,13 @@
     "before": null,
     "after": "ddb83c87da35a85270b4777bf04606d62f130969ca2f8a312c6ba659f2ae3668",
     "excerptHash": "a635641e781092d38c2a97fb38db9bb3a083df1018741e6fb863ef5362fd4984"
+  },
+  {
+    "slug": "shopify-redesign-or-product-page-fix",
+    "release": "2027-02-19T08:47:00Z",
+    "before": null,
+    "after": "454f3a9e1e61a0b533f8f8a842de5103314c0eb06e1c5945a1c2256a569fc49a",
+    "excerptHash": "deeac708f7cdf6d5bfc1da06e5d923971b28b665a53cfa371b16c653fff88014"
   },
   {
     "slug": "clinic-website-checklist-private-practice",
