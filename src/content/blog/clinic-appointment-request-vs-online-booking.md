@@ -1,12 +1,30 @@
 ---
-title: "Appointment request vs. online booking for clinics"
-metaTitle: "Clinic Appointment Requests vs. Online Booking"
+title: "Should a group practice offer online booking or appointment requests?"
+metaTitle: "Online booking or appointment requests for group practices?"
+excerpt: "Compare real-time booking with staff-reviewed requests. Use three scheduling tests to decide which flow to commission for your practice."
+articleCta: true
+updated: "2026-12-09"
 date: "2026-12-06"
-excerpt: "Decide whether your psychology practice needs a staff-confirmed appointment form or live online scheduling. Compare setup, ownership, and launch tests."
 tags: ["clinic-website", "psychology-practice", "appointment-booking"]
 ---
 
+Choose staff-reviewed requests if the practice must match people with a clinician before offering a time. Choose live booking for appointment types where the calendar, clinician and confirmation rules are reliable. A group practice can legitimately use both on the same website.
+
 Use an **appointment request form** when your team needs to choose the clinician, location, or time before confirming. Use **online booking** when patients can safely choose from real availability and the website can confirm the slot without a staff member intervening. You can offer both, but each button should say which of those things will happen.
+
+## Rehearse a Tuesday afternoon before choosing the software
+
+Suppose a fictional practice has two clinicians sharing a room and one clinician working online. A returning client already knows whom to see. A new enquiry needs a staff member to check availability and the type of service requested. Give the developer three test cards.
+
+| Test card | Expected result |
+|---|---|
+| An existing client selects an available online follow-up | One slot disappears from availability and the confirmation names the time zone |
+| Two clinicians have diary space but only one room is free | The second request cannot generate a conflicting confirmed appointment |
+| A new visitor is unsure which clinician to choose | They can request a response without choosing a clinician or disclosing clinical history |
+
+Ask reception to handle each card with the tools they use today. If staff must telephone the clinician after a slot appears booked, change that button to “Request a time” until the source of availability is dependable. Agree who deals with cancellations and what visitors see if the external calendar is unavailable.
+
+For a design discussion, bring opening hours, appointment types and a blank weekly schedule. Patient records are unnecessary. The [Alder group-practice concept](/templates/alder) lets you compare the public steps using a fictional team. Time a staff member updating one clinician’s hours as well as a visitor making a request. Both jobs matter to the price.
 
 ## What changes for the patient and your team?
 
@@ -39,4 +57,4 @@ For online appointments across time zones, check what the visitor sees on the bo
 
 If you aren't sure which to launch, pick the workflow your team can reliably support now. Use the [clinic website checklist](/blog/clinic-website-checklist-private-practice) to review the rest of the site, and the [clinic website cost guide](/blog/clinic-website-cost-private-practice) to separate build costs from running costs.
 
-Planning a new site for a psychology or therapy practice? [Tell DeviaTech how your practice handles appointments](/therapist-website-design#preview-request-form) so we can discuss which path fits. Please don't include patient information.
+Planning a new site for a psychology or therapy practice? [Tell DeviaTech how your practice handles appointments](/therapist-website-design?article=clinic-appointment-request-vs-online-booking#preview-request-form) so we can discuss which path fits. Please don't include patient information.

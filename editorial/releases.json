@@ -15,114 +15,114 @@
   },
   {
     "slug": "clinic-appointment-request-vs-online-booking",
-    "release": "2026-12-16T08:47:00Z",
+    "release": "2026-12-09T20:16:37Z",
     "before": "23dbd1b23c268c427135025d9131e33ac8f5a30ad2c12e73ac8b2340b320055f",
-    "after": "116e3817863bb4ed13d6e1c5c23a5e812e762fd34d2f9958363021fffe4bf5f5",
+    "after": "50b6746b154b0a5307be2ee8932da3e79a2cb69fb8acc41563b3601cdd4f0186",
     "excerptHash": "5fdab25fcf50309223d1240cee129522a4af9e83a1a1c8a4bd7eac405fd8bf34"
   },
   {
     "slug": "shopify-theme-section-or-app",
-    "release": "2026-12-18T08:47:00Z",
+    "release": "2026-12-09T20:16:37Z",
     "before": null,
-    "after": "bc6aff94ff1f8c8525ecd0f65116a48783d53d76505a83c9916dc9f9334c62ce",
+    "after": "f3794b5006db783816e284fac251df50b8cfe479a6af9c7ccc434cfcd92c46e4",
     "excerptHash": "a2e5a77fdb33eac746bdd5ae578f96fb077e11a5253bc00aab8169e2b332574c"
   },
   {
     "slug": "shopify-product-variants-catalogue-brief",
-    "release": "2026-12-23T08:47:00Z",
+    "release": "2026-12-09T20:16:37Z",
     "before": null,
-    "after": "ff521e288f898ea5a8e999d42d3a4fe01c82fb28733bf4d0d10b12d7a21a0d14",
+    "after": "3c6fbc9eb432f123c55b4ac29cae349e7fd9c9fce2fa392d062c9b44d766d878",
     "excerptHash": "f8a8c312c8bbc2d7c66a6c80b28bfe0a6865fdaed86f61e0310aed0cc792b006"
   },
   {
     "slug": "therapist-directory-group-practice-website",
-    "release": "2026-12-30T08:47:00Z",
+    "release": "2026-12-09T20:16:37Z",
     "before": null,
-    "after": "1c14f34e9ef8295c7a4a30dbff8796d1905a21211317680786c3a1666273441e",
+    "after": "78cd01ac0506a6de0feaf24a33a4b79b662e8f3df00f6e1b3d1e5a60d724e4bc",
     "excerptHash": "f27ad29f692a594210292a760f3cae655e84c891e2881aafacd4ff8f470b18c9"
   },
   {
     "slug": "mvp-development-cost-timeline",
-    "release": "2027-01-06T08:47:00Z",
+    "release": "2026-12-09T20:16:37Z",
     "before": "317ea922ae0038227196a5916c8c8b7cb834ae136b817dead7c35aa98b23c42f",
-    "after": "ad1217c4f8442dc51d42d23d099ebf902f21ae20ce40dea5c380ffcea4dfca46",
+    "after": "90b616fada9c6b6cfe41593d7cf9d5067d0df82f2e882ec8bb978d0ddc275340",
     "excerptHash": "82480db1ce9ddf0eaabbfd5eb19867ddcde3215ec641e85c2d086789df2a295a"
   },
   {
     "slug": "child-psychologist-website-parent-enquiry",
-    "release": "2027-01-08T08:47:00Z",
+    "release": "2026-12-09T20:16:37Z",
     "before": null,
-    "after": "446ee3ab4038e986596ac078788704116f9381195e4ba57eee760dd41bb98f20",
+    "after": "ff5f83cbf632942d26959ac216385113d18434f10eaef05045977cc34a12b828",
     "excerptHash": "fe86c03e86357c96fada648db94795b0b5293354dfb97da03b26fc6b40be98ef"
   },
   {
     "slug": "shopify-cod-payments-meta-pixel-checklist",
-    "release": "2027-01-13T08:47:00Z",
+    "release": "2026-12-09T20:16:37Z",
     "before": "9ef9b5c0dce6435e234bc635b34bcd7bb76e427481bfa70076e9d5eaf85c5434",
-    "after": "563dfe38a76c6cc773c68432f2321bbda6e15cca80972b07585fb9429d440ee5",
+    "after": "4c7c7a59fb310bad81ef021f787dd0aba67bf8ae6a276dc588f305eb4dd4c2a9",
     "excerptHash": "ce020a994c0c57fa711cf70a8c507ea1533e63e3b21acbba65eb4358e0ef4d63"
   },
   {
     "slug": "therapist-website-redesign-keep-referrals",
-    "release": "2027-01-20T08:47:00Z",
+    "release": "2026-12-09T20:16:37Z",
     "before": null,
-    "after": "a62ec71773d8aabc7f9a8df3152c90b1442164daa8f08c0124deb33181d02eaf",
+    "after": "d8c992b94179dd3eaee74b64454005e1bcf39acf7158cc2c1bb021260b2a0bba",
     "excerptHash": "780ffbf9ec9543f0a6342e5219ea402aab9964f8c90020bde868345b6ebf311e"
   },
   {
     "slug": "shopify-store-pickup-lahore",
-    "release": "2027-01-22T08:47:00Z",
+    "release": "2026-12-09T20:16:37Z",
     "before": null,
-    "after": "d4882734a8ab5cf950a263588b0e6b9c1eee8d0246626494b782b43c002c8aa1",
+    "after": "8f5f89ab1186bca3496c8639463a9c356e9f705c0dcc670f37e2fd5a8d17f998",
     "excerptHash": "cf871a4815c0e5678734911d4abc1f13c13b4be8067e21c911bf1ddea0252699"
   },
   {
     "slug": "shopify-store-development-cost-pakistan",
-    "release": "2027-01-27T08:47:00Z",
+    "release": "2026-12-09T20:16:37Z",
     "before": "d3d1b7324f6522de1dbe4043cc591c71c1dd5d047b877a500a15daaf273081d7",
-    "after": "66d1c4bca1adce2961f343f68ca555e0a9f93f8ae1de580b344cc3b97581a8e9",
+    "after": "d3d33767b6d5b6b3acd9fb8ef06f01471eb0ee11ff8fd2e033f998475cb45a10",
     "excerptHash": "ffc8e2ca4684d7b283d2e2825ef35045e4b96741557f73506d4fc21927fa7b9b"
   },
   {
     "slug": "bilingual-therapist-website-scope",
-    "release": "2027-02-03T08:47:00Z",
+    "release": "2026-12-09T20:16:37Z",
     "before": null,
-    "after": "91607d4a24a44f371c1e26455129cfe1d950cbc3d3aa3b1370ca23615b34973f",
+    "after": "d5b1dd2fc52c13f9b6b2d5ee037d277b0e9c6ab5de8cae7181ce5cad6dae0d0a",
     "excerptHash": "25e9298c2c8308920721fa4bb1ff9fc36d632488113b2a2ada408e07038ccc01"
   },
   {
     "slug": "spreadsheet-to-web-app-pilot",
-    "release": "2027-02-05T08:47:00Z",
+    "release": "2026-12-09T20:16:37Z",
     "before": null,
-    "after": "41a6ee58b7a2526b87919dd1cf36fd67a8fa9352cb2e8a3e8bf68cb23c7fa29c",
+    "after": "2f8c50bff92fed9981a8a4b424e12d15f0876b4956a985ecfb6537748f32b426",
     "excerptHash": "31f354dcaf9298126cd7f68f21d28237d7955a7e6ec125b45cb5924c00565469"
   },
   {
     "slug": "web-app-pilot-handover",
-    "release": "2027-02-10T08:47:00Z",
+    "release": "2026-12-09T20:16:37Z",
     "before": null,
-    "after": "6fbeba83886d24b678a020cfbff377cd78ff02accc8086934d193562de1479c1",
+    "after": "ffe030ec926b2eae1032bc8d8657aeb490c47ea7ff049b994902dd664d61391a",
     "excerptHash": "34b0c204521a56fcb3be524b4931fa71584c7010856294d23b9c644a15ed574c"
   },
   {
     "slug": "move-existing-store-to-shopify-pakistan",
-    "release": "2027-02-17T08:47:00Z",
+    "release": "2026-12-09T20:16:37Z",
     "before": null,
-    "after": "ddb83c87da35a85270b4777bf04606d62f130969ca2f8a312c6ba659f2ae3668",
+    "after": "f4f3ad72d06ad158e3c24cbd0ed0aade693394b0a28d5cac73329d3526dcd5bc",
     "excerptHash": "a635641e781092d38c2a97fb38db9bb3a083df1018741e6fb863ef5362fd4984"
   },
   {
     "slug": "shopify-redesign-or-product-page-fix",
-    "release": "2027-02-19T08:47:00Z",
+    "release": "2026-12-09T20:16:37Z",
     "before": null,
-    "after": "454f3a9e1e61a0b533f8f8a842de5103314c0eb06e1c5945a1c2256a569fc49a",
+    "after": "8aae6071d5316ac2783ac2f65b306accfc1721b597f11ee8b39943165864cde0",
     "excerptHash": "deeac708f7cdf6d5bfc1da06e5d923971b28b665a53cfa371b16c653fff88014"
   },
   {
     "slug": "clinic-website-checklist-private-practice",
-    "release": "2027-02-24T08:47:00Z",
+    "release": "2026-12-09T20:16:37Z",
     "before": "ccc8d6aa788b5e51cea233db5765ff4064a0ea5c527cf7b4bd66df13da56c178",
-    "after": "deac982c842acfa4727c7001aad5c1f000e09d9ceb50bb0c57b7c4ab9999a48c",
+    "after": "83c458660850a0e9264ace1383a589bc16726c8e92ec6b770b2637390f93fa6d",
     "excerptHash": "9c21174f069617110978d8ce7d9fe3163d33d5c31fbff6f7cf9644ed4139cade"
   }
 ]
