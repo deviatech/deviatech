@@ -6,7 +6,10 @@ import { LinkedInIcon, FacebookIcon, InstagramIcon } from "@/components/ui/Socia
 const quickLinks = [
   { label: "Templates", href: "/templates" },
   { label: "Work", href: "/#work" },
-  { label: "Services", href: "/shopify-development-lahore" },
+  { label: "Shopify store development", href: "/shopify-development-lahore" },
+  { label: "Therapist website design", href: "/therapist-website-design" },
+  { label: "Business websites and web apps", href: "/web-development-lahore" },
+  { label: "Startup MVP development", href: "/mvp-development" },
   { label: "About", href: "/about" },
   { label: "Stack", href: "/#stack" },
   { label: "Blog", href: "/blog" },
