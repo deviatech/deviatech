@@ -21,7 +21,7 @@ export const en: TherapistLandingContent = {
   hero: {
     eyebrow: "Websites for Therapists, by DeviaTech",
     heading: "Website design for therapists, psychologists, and counselors",
-    body: "DeviaTech designs and develops calm, credible websites for therapists, psychologists, counselors, and private practices—built to help the right clients find and trust you.",
+    body: "We design websites for private practices worldwide. Show prospective clients who you work with, what a session looks like and how to request an appointment. Start with a free homepage preview tailored to your practice.",
     primaryCta: "Request My Free Preview",
     secondaryCta: "View Live Concept",
     reassurance: "Receive a personalized homepage concept with no payment or commitment required.",
@@ -227,6 +227,12 @@ export const en: TherapistLandingContent = {
   },
   faq: {
     heading: "Frequently asked questions",
+    resources: [
+      { label: "Compare website costs for a private practice", href: "/blog/clinic-website-cost-private-practice" },
+      { label: "Choose between appointment requests and online booking", href: "/blog/clinic-appointment-request-vs-online-booking" },
+      { label: "See a solo therapist website example", href: "/templates/morrow" },
+      { label: "See a group practice website example", href: "/templates/alder" },
+    ],
     guide: {
       before: "Preparing your brief? Read the",
       label: "Clinic website checklist",
@@ -234,6 +240,14 @@ export const en: TherapistLandingContent = {
       href: "/blog/clinic-website-checklist-private-practice",
     },
     items: [
+      {
+        question: "What does a therapist website cost?",
+        answer: "We quote each practice after reviewing its pages, languages and appointment workflow. A solo practice with supplied copy and a contact page has a different scope from a group practice with practitioner profiles and booking. You can request the homepage preview before committing to a build.",
+      },
+      {
+        question: "Can I work with DeviaTech from outside Pakistan?",
+        answer: "Yes. We work remotely with private practices worldwide. Tell us where you practise, which languages your clients use and how you handle appointment requests so we can scope the website around your practice.",
+      },
       {
         question: "Do I need to prepare all the content?",
         answer:
@@ -252,7 +266,7 @@ export const en: TherapistLandingContent = {
       {
         question: "Can the website support multiple languages?",
         answer:
-          "Yes. Multilingual support, including right-to-left languages such as Persian and Urdu, is available as part of the Practice and International packages.",
+          "Yes. Multilingual support, including right-to-left languages such as Persian and Urdu, is included in the price of the International package only.",
       },
       {
         question: "Will I own the finished website?",

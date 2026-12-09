@@ -9,8 +9,6 @@ export interface CaseStudy {
   process: string[];
   timeline: string;
   result: string;
-  testimonial: string;
-  testimonialAttribution: string;
   stack: string[];
   link?: string;
   cta: string;
@@ -28,8 +26,6 @@ export const caseStudies: CaseStudy[] = [
     process: ["Defined the core resume workflow", "Built and reviewed the product in weekly increments", "Connected the interface to the product services", "Prepared the application for real users"],
     timeline: "Built in weekly increments, with reviews along the way instead of one long build-and-reveal.",
     result: "Cvilo is live: an AI-powered resume builder people use to create and refine their resumes.",
-    testimonial: "Client testimonial pending approval.",
-    testimonialAttribution: "Cvilo team, pending approval",
     stack: ["Next.js", "React", "Golang", "AI"],
     link: "https://cvilo.com",
     cta: "Discuss your product MVP",
@@ -45,8 +41,6 @@ export const caseStudies: CaseStudy[] = [
     process: ["Mapped the desktop-to-dashboard workflow", "Built the tag-writing and management surfaces", "Integrated the product services", "Tested the connected workflow across environments"],
     timeline: "Built in stages, with integration reviews as the desktop app and web dashboard came together.",
     result: "EasyfyTag is a working platform now, covering tag writing, web management, and the services that connect the two.",
-    testimonial: "Client testimonial pending approval.",
-    testimonialAttribution: "EasyfyTag team, pending approval",
     stack: ["Electron.js", "React", "Go", "Docker"],
     link: "https://easyfytag.com",
     cta: "Discuss your connected product",
@@ -62,8 +56,6 @@ export const caseStudies: CaseStudy[] = [
     process: ["Reviewed the product catalogue and Instagram-led customer journey", "Planned the store structure", "Built the shopping experience", "Reviewed the path from product discovery to order"],
     timeline: "The store launched as a focused ecommerce site for a local gift business in Lahore.",
     result: "Ala Gallery now has an online store, giving its Instagram audience a direct way to browse products and place orders.",
-    testimonial: "Client testimonial pending approval.",
-    testimonialAttribution: "Ala Gallery team, pending approval",
     stack: ["E-commerce"],
     cta: "Plan your ecommerce store",
   },
@@ -78,8 +70,6 @@ export const caseStudies: CaseStudy[] = [
     process: ["Planned the public website and content needs", "Built the frontend experience", "Connected the custom CMS", "Tested the content management workflow"],
     timeline: "The website and CMS were built and reviewed in stages, covering both the public frontend and the admin panel.",
     result: "Nabtahvie now has a public corporate website backed by a CMS its team can use to manage content.",
-    testimonial: "Client testimonial pending approval.",
-    testimonialAttribution: "Nabtahvie team, pending approval",
     stack: ["Next.js", "Tailwind CSS", "Laravel"],
     link: "https://nabtahvie.ir",
     cta: "Discuss your business website",

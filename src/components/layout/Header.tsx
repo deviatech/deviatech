@@ -19,7 +19,7 @@ import { WhatsAppIcon } from "@/components/ui/SocialIcons";
 const navLinks = [
   { label: "Templates", href: "/templates", icon: LuLayers },
   { label: "Work", href: "/#work", icon: LuBriefcase },
-  { label: "Services", href: "/shopify-development-lahore", icon: LuLayers },
+  { label: "Services", href: "/#services", icon: LuLayers },
   { label: "Stack", href: "/#stack", icon: LuBoxes },
   { label: "Blog", href: "/blog", icon: LuNewspaper },
   { label: "Contact", href: "/contact", icon: LuMail },

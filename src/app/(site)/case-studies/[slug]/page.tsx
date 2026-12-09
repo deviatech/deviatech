@@ -99,15 +99,9 @@ export default async function CaseStudyPage({
           <p className="mt-5 font-body leading-7 text-ink-soft">{caseStudy.timeline}</p>
         </div>
       </div>
-      <div className="mt-14 grid gap-12 border-t border-line-grid pt-12 md:grid-cols-2">
-        <div>
-          <h2 className="font-display text-2xl font-semibold text-ink">Result</h2>
-          <p className="mt-4 font-body leading-8 text-ink-soft">{caseStudy.result}</p>
-        </div>
-        <figure className="border-l-2 border-accent-amber pl-6">
-          <blockquote className="font-body text-lg leading-8 text-ink">&ldquo;{caseStudy.testimonial}&rdquo;</blockquote>
-          <figcaption className="mt-4 font-mono text-xs text-ink-soft">{caseStudy.testimonialAttribution}</figcaption>
-        </figure>
+      <div className="mt-14 max-w-3xl border-t border-line-grid pt-12">
+        <h2 className="font-display text-2xl font-semibold text-ink">Result</h2>
+        <p className="mt-4 font-body leading-8 text-ink-soft">{caseStudy.result}</p>
       </div>
       <div className="mt-14 border-t border-line-grid pt-8">
         <p className="font-mono text-xs tracking-wide text-ink-soft">TECHNOLOGY</p>
