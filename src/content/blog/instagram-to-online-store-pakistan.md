@@ -1,9 +1,10 @@
 ---
-title: "From Instagram DMs to an online store in Pakistan"
-metaTitle: "Instagram to online store in Pakistan"
+title: "From Instagram orders to Shopify in Pakistan: what to send for a quote"
+metaTitle: "Instagram to Shopify in Pakistan: a quote checklist"
+excerpt: "Prepare a sample product, an order and your delivery rules before you ask for a Shopify estimate. Includes a worked Lahore boutique brief."
+articleCta: true
+updated: "2026-12-09"
 date: "2026-08-18"
-updated: "2026-12-01"
-excerpt: "Selling through Instagram in Pakistan? Learn when to add a Shopify store, what to check on mobile, and what to prepare before requesting a quote."
 tags: ["shopify", "instagram", "ecommerce", "pakistan", "d2c"]
 faqs:
   - question: "Do I have to stop posting on Instagram once I have a store?"
@@ -16,9 +17,26 @@ faqs:
     answer: "Yes. Shopify supports cash on delivery as a manual payment method. Decide who confirms orders, where you offer COD, and when staff should mark an order as paid."
 ---
 
+A Shopify estimate is easier to compare when the developer can follow **one real product from Instagram post to dispatched order**. Send a sample item with its options, the delivery rule you apply and the steps your team takes after someone says “I’ll take it.” Remove customer names, phone numbers and addresses from the example.
+
 Keep Instagram for product discovery. Add a Shopify store when direct messages make it hard to track confirmed orders, stock, or delivery. Start with the products you already sell most often, and check that a customer can choose an option and complete checkout on a phone.
 
 That system holds up until it doesn't. The point it breaks is usually not about sales volume. It's the moment you can't tell which DM turned into a confirmed order, a customer asks where their package is and you have to scroll back three days to find the thread, or you post a new product and spend the next hour typing the same price to twenty different people.
+
+## Turn one DM sale into a build brief
+
+Imagine a Lahore boutique selling a stitched suit in two colours. The blue suit comes in three sizes, but the green comes in two. A photo grid suggests two products. The person packing orders has five stock quantities to maintain. Mark the unavailable combination explicitly, attach a photo for each colour and say whether size changes the price. This lets a developer price the catalogue work before either side commits to adding every item.
+
+| Send with the enquiry | What the developer can decide |
+|---|---|
+| One launch-ready item and one messy item | Whether import, cleanup or photography sits outside the build |
+| Delivery rules for Lahore and for the rest of your service area | What the checkout should charge and which addresses need review |
+| The steps from a COD order to packing | Where a confirmation call belongs and who sees the order next |
+| A sample exchange with all customer details removed | What staff need to see when size or stock changes after checkout |
+
+**A brief you can copy:** “We sell [product] through Instagram. We want [number] styles at launch. Our most complicated style has [options]. We deliver to [areas]. [Role] confirms COD orders and [role] updates stock after exchanges. Our photos are [ready/in progress]. Please price a first release and list what we must supply.”
+
+If the catalogue is incomplete, ask for a quote covering a representative first collection and a separate price for loading the rest. The choice is then between two defined launches. DeviaTech’s [Ala Gallery project](/case-studies/ala-gallery-ecommerce) illustrates the move from social discovery to an online gift catalogue. It documents an ecommerce project in Lahore; it makes no claim about a merchant’s Shopify sales.
 
 ## What actually changes with a real store
 
@@ -61,4 +79,6 @@ Before choosing a theme, write down what you want to sell, how you will collect 
 
 If your catalog is still taking shape, an approximate product count is enough to start.
 
-[Request a Shopify store estimate](/shopify-development-lahore)
+[Request a Shopify store estimate](/shopify-development-lahore?article=instagram-to-online-store-pakistan)
+
+[Discuss your Shopify build with DeviaTech](/shopify-development-lahore?article=instagram-to-online-store-pakistan) or [send a written estimate request](/contact?article=instagram-to-online-store-pakistan#contact). Choose “Shopify store” and include the example you want priced.
