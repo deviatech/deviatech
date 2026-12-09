@@ -160,6 +160,14 @@ export default async function CommercialPage({
         </div>
       </div>
 
+      {page.slug === "shopify-development-lahore" && (
+        <section className="mt-16 border-t border-line-grid pt-12">
+          <h2 className="font-display text-2xl font-semibold">Try a Shopify store before you commission one</h2>
+          <p className="mt-4 max-w-2xl leading-7 text-ink-soft">Explore Silt &amp; Slip, our ceramics store concept. Choose a size, edit your bag and compare Lahore delivery with pickup in a sample order.</p>
+          <Link className="mt-4 inline-block text-accent-rust underline" href="/shopify-store-demo">Explore the Silt &amp; Slip store demo</Link>
+        </section>
+      )}
+
       {portfolio && (
         <div className="mt-16 border-t border-line-grid pt-12">
           <p className="font-mono text-xs tracking-wide text-ink-soft">RELEVANT PORTFOLIO</p>

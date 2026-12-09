@@ -232,6 +232,8 @@ export const en: TherapistLandingContent = {
       { label: "Choose between appointment requests and online booking", href: "/blog/clinic-appointment-request-vs-online-booking" },
       { label: "See a solo therapist website example", href: "/templates/morrow" },
       { label: "See a group practice website example", href: "/templates/alder" },
+      { label: "Explore Luma in English, Persian and Urdu", href: "/templates/luma" },
+      { label: "See a child psychologist website designed for caregivers", href: "/templates/little-fieldnotes" },
     ],
     guide: {
       before: "Preparing your brief? Read the",

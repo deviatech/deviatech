@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import SheetFrame from "@/components/ui/SheetFrame";
 import { caseStudies, getCaseStudyBySlug } from "@/content/case-studies";
+import { commercialPages } from "@/content/commercial-pages";
 import { site } from "@/content/site";
 import Button from "@/components/ui/Button";
 import { buildWhatsAppLink } from "@/lib/whatsapp";
@@ -42,6 +43,8 @@ export default async function CaseStudyPage({
   const { slug } = await params;
   const caseStudy = getCaseStudyBySlug(slug);
   if (!caseStudy) notFound();
+
+  const relatedServices = commercialPages.filter((service) => service.portfolioSlug === caseStudy.slug);
 
   const caseStudyJsonLd = {
     "@context": "https://schema.org",
@@ -117,6 +120,11 @@ export default async function CaseStudyPage({
       <div className="mt-14 border-t border-line-grid pt-8">
         <h2 className="font-display text-2xl font-semibold text-ink">Working on something similar?</h2>
         <p className="mt-3 max-w-2xl font-body leading-7 text-ink-soft">Tell us what you are trying to launch and we will help define the next useful step.</p>
+        <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-sm text-accent-rust">
+          {relatedServices.map((service) => (
+            <li key={service.slug}><Link className="underline" href={`/${service.slug}`}>{service.name} service details</Link></li>
+          ))}
+        </ul>
         <Button
           href={buildWhatsAppLink(`Hi DeviaTech, I want to discuss a project similar to ${caseStudy.name}.`)}
           target="_blank"
