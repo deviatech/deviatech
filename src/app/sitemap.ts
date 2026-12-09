@@ -55,6 +55,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...(canPublishPrivacyPolicy(privacyPolicy) && privacyPolicy.effectiveDate
       ? [{ url: `${site.url}/privacy-policy`, lastModified: privacyPolicy.effectiveDate }]
       : []),
+    { url: `${site.url}/shopify-store-demo` },
     { url: `${site.url}/templates` },
     ...templates.map((template) => ({ url: `${site.url}/templates/${template.slug}` })),
     ...commercialPages.map((page) => ({
