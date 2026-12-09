@@ -1,3 +1,4 @@
+import { publishedArticle } from "@/lib/blog";
 import type { Metadata } from "next";
 import TherapistLanding from "@/features/therapist-landing/components/TherapistLanding";
 import { en } from "@/features/therapist-landing/content/en";
@@ -5,7 +6,13 @@ import { therapistLandingJsonLd, therapistLandingMetadata } from "@/features/the
 
 export const metadata: Metadata = therapistLandingMetadata(en);
 
-export default function TherapistWebsiteDesignPage() {
+export default async function TherapistWebsiteDesignPage({
+  searchParams,
+}: { searchParams: Promise<{ article?: string | string[] }> }) {
+  const article = publishedArticle((await searchParams).article);
+  const content = article
+    ? { ...en, whatsappMessage: `${en.whatsappMessage}\nArticle: /blog/${article}` }
+    : en;
   return (
     <>
       {therapistLandingJsonLd(en).map((schema) => (
@@ -15,7 +22,7 @@ export default function TherapistWebsiteDesignPage() {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
         />
       ))}
-      <TherapistLanding content={en} />
+      <TherapistLanding content={content} />
     </>
   );
 }

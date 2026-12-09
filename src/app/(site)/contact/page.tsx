@@ -1,3 +1,4 @@
+import { publishedArticle } from "@/lib/blog";
 import type { Metadata } from "next";
 import Link from "next/link";
 import SheetFrame from "@/components/ui/SheetFrame";
@@ -19,12 +20,14 @@ export const metadata: Metadata = {
   },
 };
 
-export default async function ContactPage({ searchParams }: { searchParams: Promise<{ template?: string; variant?: string }> }) {
+export default async function ContactPage({ searchParams }: { searchParams: Promise<{ template?: string; variant?: string; article?: string }> }) {
   const query = await searchParams;
   const template = typeof query.template === "string" ? getTemplate(query.template) : undefined;
   const variant = template?.variants.find((item) => item.slug === query.variant);
   const enquiryLabel = template && variant ? `${template.name} — ${variant.name}` : "";
-  const initialMessage = enquiryLabel ? `I am interested in ${enquiryLabel}. Please help me with pricing and personalisation.` : "";
+  const article = publishedArticle(query.article);
+  const templateMessage = enquiryLabel ? `I am interested in ${enquiryLabel}. Please help me with pricing and personalisation.` : "";
+  const initialMessage = article ? [templateMessage || "I would like to discuss a project.", `Article: /blog/${article}`].join("\n") : templateMessage;
   return (
     <>
       <SheetFrame number="C1" label="CONTACT">

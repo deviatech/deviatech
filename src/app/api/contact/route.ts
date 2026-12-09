@@ -3,6 +3,13 @@ import { Resend } from "resend";
 import { site } from "@/content/site";
 import { SUPPORTED_LOCALES, type Locale } from "@/lib/locales";
 
+import { publishedArticle } from "@/lib/blog";
+
+function articleReference(body: Record<string, unknown>): string[] {
+  const slug = publishedArticle(body.article);
+  return slug ? [`Article CTA: /blog/${slug}`] : [];
+}
+
 const MAX_LENGTH = 2000;
 const MAX_BODY_BYTES = 20_000;
 
@@ -209,6 +216,7 @@ async function handleTherapistLead(body: Record<string, unknown>) {
       `Source: ${source}`,
       `Locale: ${locale}`,
       `Name: ${fullName}`,
+      ...articleReference(body),
       `Role: ${role}`,
       `Country: ${country}`,
       `Website/Instagram: ${website || "-"}`,
@@ -276,7 +284,7 @@ export async function POST(req: NextRequest) {
 
   const result = await sendMail(
     `New project inquiry from ${name}`,
-    `Name: ${name}\nContact: ${contact}\nProject type: ${projectType}\nApproximate budget: ${budget}\nPreferred contact: ${preferredContact}\n\n${message}`,
+    [...articleReference(body), `Name: ${name}\nContact: ${contact}\nProject type: ${projectType}\nApproximate budget: ${budget}\nPreferred contact: ${preferredContact}\n\n${message}`].join("\n"),
     contact,
   );
 

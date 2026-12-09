@@ -183,7 +183,7 @@ export default async function BlogPostPage({
         </aside>
       )}
       {/* The clinic checklist has its own preview CTA in the article. */}
-      {post.slug !== "clinic-website-checklist-private-practice" &&
+      {!post.articleCta && post.slug !== "clinic-website-checklist-private-practice" &&
         post.slug !== "clinic-website-cost-private-practice" && (
         <aside className="mt-12 border-t border-line-grid pt-8">
           <p className="font-mono text-xs tracking-wide text-ink-soft">NEXT STEP</p>

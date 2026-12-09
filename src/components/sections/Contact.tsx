@@ -27,6 +27,7 @@ export default function Contact({ initialMessage = "", enquiryLabel = "" }: { in
     setStatus("submitting");
     const form = e.currentTarget;
     const data = {
+      article: new URLSearchParams(window.location.search).get("article"),
       name: (form.elements.namedItem("name") as HTMLInputElement).value,
       contact: (form.elements.namedItem("contact") as HTMLInputElement).value,
       projectType: (form.elements.namedItem("projectType") as HTMLSelectElement).value,
@@ -43,7 +44,6 @@ export default function Contact({ initialMessage = "", enquiryLabel = "" }: { in
       });
       if (!res.ok) throw new Error("Request failed");
       trackEvent("form_submit", { location: window.location.pathname });
-      trackEvent("consultation_booked", { location: window.location.pathname });
       form.reset();
       router.push("/thank-you");
     } catch {

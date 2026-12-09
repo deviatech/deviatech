@@ -62,6 +62,7 @@ export interface BlogPostMeta {
 }
 
 export interface BlogPost extends BlogPostMeta {
+  articleCta: boolean;
   html: string;
 }
 
@@ -71,6 +72,12 @@ function readSlugs(): string[] {
     .readdirSync(BLOG_DIR)
     .filter((file) => file.endsWith(".md"))
     .map((file) => file.replace(/\.md$/, ""));
+}
+
+export function publishedArticle(value: unknown): string | undefined {
+  return typeof value === "string" && value.length <= 160 && readSlugs().includes(value)
+    ? value
+    : undefined;
 }
 
 export function getAllPosts(): BlogPostMeta[] {
@@ -110,6 +117,7 @@ export function getPostBySlug(slug: string): BlogPost | null {
     image: data.image,
     imageAlt: data.imageAlt,
     faqs: parseFaqs(data.faqs),
+    articleCta: data.articleCta === true,
     html: marked.parse(content, { async: false }) as string,
   };
 }

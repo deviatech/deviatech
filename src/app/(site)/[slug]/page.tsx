@@ -7,6 +7,7 @@ import { commercialPages, getCommercialPageBySlug } from "@/content/commercial-p
 import { getCaseStudyBySlug } from "@/content/case-studies";
 import { buildWhatsAppLink } from "@/lib/whatsapp";
 import { organizationId } from "@/lib/site-entities";
+import { publishedArticle } from "@/lib/blog";
 import { site } from "@/content/site";
 
 export function generateStaticParams() {
@@ -38,16 +39,18 @@ export async function generateMetadata({
 
 export default async function CommercialPage({
   params,
+  searchParams,
 }: {
+  searchParams: Promise<{ article?: string | string[] }>;
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
   const page = getCommercialPageBySlug(slug);
   if (!page) notFound();
   const portfolio = getCaseStudyBySlug(page.portfolioSlug);
-  const whatsappHref = buildWhatsAppLink(
-    page.whatsappMessage ?? `Hi DeviaTech, I want to talk about ${page.name}.`,
-  );
+  const article = publishedArticle((await searchParams).article);
+  const message = page.whatsappMessage ?? `Hi DeviaTech, I want to talk about ${page.name}.`;
+  const whatsappHref = buildWhatsAppLink(article ? `${message}\nArticle: /blog/${article}` : message);
 
   const pageJsonLd = {
     "@context": "https://schema.org",
