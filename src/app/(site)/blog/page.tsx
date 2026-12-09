@@ -5,17 +5,15 @@ import Card from "@/components/ui/Card";
 import { getAllPosts } from "@/lib/blog";
 import { site } from "@/content/site";
 
-const description = "Buying guides for Shopify merchants in Pakistan, therapists choosing a practice website and founders planning a web app or MVP.";
-
 export const metadata: Metadata = {
   title: "Blog | DeviaTech",
-  description,
+  description: "Notes on building software and stores for local businesses and startup founders in Lahore.",
   alternates: {
     canonical: "/blog",
   },
   openGraph: {
-    title: "DeviaTech buying guides | Shopify, therapist websites and MVPs",
-    description,
+    title: "DeviaTech Blog | Software and Shopify insights from Lahore",
+    description: "Practical notes on Shopify stores, MVP development, pricing, and launching software in Lahore.",
     url: "/blog",
     type: "website",
     images: [site.shareImage],
@@ -23,9 +21,7 @@ export const metadata: Metadata = {
 };
 
 export default function BlogIndexPage() {
-  const posts = getAllPosts().sort((a, b) =>
-    (b.updated ?? b.date).localeCompare(a.updated ?? a.date) || b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug),
-  );
+  const posts = getAllPosts();
 
   const breadcrumbJsonLd = {
     "@context": "https://schema.org",
@@ -44,7 +40,7 @@ export default function BlogIndexPage() {
       />
       <p className="font-mono text-xs tracking-wide text-ink-soft">NOTES</p>
       <h1 className="mt-2 font-display text-2xl font-semibold text-ink md:text-3xl">
-        Shopify, practice websites and web app guides
+        From the studio.
       </h1>
       {posts.length === 0 ? (
         <p className="mt-8 font-body text-ink-soft">No posts yet — check back soon.</p>
@@ -56,10 +52,7 @@ export default function BlogIndexPage() {
                 href={`/blog/${post.slug}`}
                 className="group block focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-amber"
               >
-                <p className="font-mono text-xs text-accent-rust">
-                  {post.updated && post.updated !== post.date && "Updated "}
-                  <time dateTime={post.updated ?? post.date}>{post.updated ?? post.date}</time>
-                </p>
+                <p className="font-mono text-xs text-accent-rust">{post.date}</p>
                 <h2 className="mt-2 font-display text-lg font-semibold text-ink group-hover:text-accent-rust">
                   {post.title}
                 </h2>
