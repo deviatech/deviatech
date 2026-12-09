@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { publishedArticle } from "@/lib/blog";
 import Button from "@/components/ui/Button";
 import { templates } from "@/features/templates/catalog";
 import TemplatePreview from "@/features/templates/TemplatePreview";
@@ -9,6 +10,7 @@ import { catalogDescription, catalogJsonLd, catalogTitle, templateMetadata, temp
 export const metadata = templateMetadata();
 
 export default function TemplatesPage() {
+  const comparisonGuide = publishedArticle("therapist-website-template-or-custom-design");
   return (
     <div className={styles.page}>
       <JsonLd data={catalogJsonLd()} />
@@ -59,6 +61,9 @@ export default function TemplatesPage() {
           ))}
         </ul>
         <p>Each demo shows a fictional practice. Request previews and sample forms do not send information or make bookings.</p>
+        {comparisonGuide && (
+          <Link href={`/blog/${comparisonGuide}`}>Test a referral before choosing a template or custom design</Link>
+        )}
       </section>
       <aside className={styles.serviceLink}>
         <h2>Building a therapy practice online?</h2>

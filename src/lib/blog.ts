@@ -50,6 +50,7 @@ export interface BlogPostMeta {
   title: string;
   /** Short <title> tag text. Falls back to `title` when absent. */
   metaTitle?: string;
+  buyerService?: string;
   date: string;
   /** Last content update. Falls back to `date` when absent. */
   updated?: string;
@@ -88,6 +89,7 @@ export function getAllPosts(): BlogPostMeta[] {
       return {
         slug,
         title: data.title ?? slug,
+        buyerService: data.buyerService,
         metaTitle: data.metaTitle,
         date: data.date ?? "",
         updated: data.updated,
@@ -101,6 +103,12 @@ export function getAllPosts(): BlogPostMeta[] {
     .sort((a, b) => (a.date < b.date ? 1 : -1));
 }
 
+export function getBuyerGuideLinks(service: string) {
+  return getAllPosts()
+    .filter((post) => post.buyerService === service)
+    .map((post) => ({ label: post.title, href: `/blog/${post.slug}` }));
+}
+
 export function getPostBySlug(slug: string): BlogPost | null {
   const filePath = path.join(BLOG_DIR, `${slug}.md`);
   if (!fs.existsSync(filePath)) return null;
@@ -109,6 +117,7 @@ export function getPostBySlug(slug: string): BlogPost | null {
   return {
     slug,
     title: data.title ?? slug,
+    buyerService: data.buyerService,
     metaTitle: data.metaTitle,
     date: data.date ?? "",
     updated: data.updated,
