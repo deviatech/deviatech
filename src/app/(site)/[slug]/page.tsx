@@ -174,7 +174,7 @@ export default async function CommercialPage({
           <h2 className="font-display text-2xl font-semibold">Before requesting a quote</h2>
           <ul className="mt-4 list-disc space-y-3 pl-5">
             {buyerGuides.map(({ href, label }) => (
-              <li key={href}><Link className="text-accent-rust underline" href={href}>{label}</Link></li>
+              <li key={href}><a className="text-accent-rust underline" href={href}>{label}</a></li>
             ))}
           </ul>
         </section>

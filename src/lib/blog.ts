@@ -100,7 +100,7 @@ export function getAllPosts(): BlogPostMeta[] {
         faqs: parseFaqs(data.faqs),
       };
     })
-    .sort((a, b) => (a.date < b.date ? 1 : -1));
+    .sort((a, b) => (b.updated ?? b.date).localeCompare(a.updated ?? a.date) || a.slug.localeCompare(b.slug));
 }
 
 export function getBuyerGuideLinks(service: string) {

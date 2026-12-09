@@ -10,8 +10,8 @@ export const workEyebrow = "PRODUCTS WE'VE BUILT";
 
 export const work: WorkItem[] = [
   {
-    name: "Cvilo",
-    description: "An AI-powered resume builder (cvilo.com)",
+    name: "CVilo",
+    description: "A resume editor with AI-assisted writing",
     tags: ["Next.js", "React", "Golang", "AI"],
     url: "https://cvilo.com",
     caseStudySlug: "cvilo-ai-resume-builder",
