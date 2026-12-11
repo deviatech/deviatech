@@ -1,4 +1,4 @@
-import { publishedArticle } from "@/lib/blog";
+import { getPostBySlug, publishedArticle } from "@/lib/blog";
 import type { Metadata } from "next";
 import Link from "next/link";
 import SheetFrame from "@/components/ui/SheetFrame";
@@ -26,6 +26,10 @@ export default async function ContactPage({ searchParams }: { searchParams: Prom
   const variant = template?.variants.find((item) => item.slug === query.variant);
   const enquiryLabel = template && variant ? `${template.name} — ${variant.name}` : "";
   const article = publishedArticle(query.article);
+  const buyerService = article ? getPostBySlug(article)?.buyerService : undefined;
+  const isShopifyEnquiry = buyerService === "shopify-development-lahore"
+    || (!buyerService && article === "shopify-product-variants-catalogue-brief");
+  const initialProjectType = enquiryLabel ? "Business website" : isShopifyEnquiry ? "Shopify store" : "";
   const templateMessage = enquiryLabel ? `I am interested in ${enquiryLabel}. Please help me with pricing and personalisation.` : "";
   const initialMessage = article ? [templateMessage || "I would like to discuss a project.", `Article: /blog/${article}`].join("\n") : templateMessage;
   return (
@@ -49,7 +53,12 @@ export default async function ContactPage({ searchParams }: { searchParams: Prom
           Chat on WhatsApp
         </Link>
       </SheetFrame>
-      <Contact key={enquiryLabel} initialMessage={initialMessage} enquiryLabel={enquiryLabel} />
+      <Contact
+        key={`${enquiryLabel}:${article ?? ""}`}
+        initialMessage={initialMessage}
+        enquiryLabel={enquiryLabel}
+        initialProjectType={initialProjectType}
+      />
     </>
   );
 }
