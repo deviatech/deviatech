@@ -11,7 +11,15 @@ import { useRouter } from "next/navigation";
 
 type Status = "idle" | "submitting" | "success" | "error";
 
-export default function Contact({ initialMessage = "", enquiryLabel = "" }: { initialMessage?: string; enquiryLabel?: string }) {
+export default function Contact({
+  initialMessage = "",
+  enquiryLabel = "",
+  initialProjectType = "",
+}: {
+  initialMessage?: string;
+  enquiryLabel?: string;
+  initialProjectType?: "" | "Business website" | "Shopify store";
+}) {
   const [status, setStatus] = useState<Status>("idle");
   const formStarted = useRef(false);
   const router = useRouter();
@@ -82,7 +90,7 @@ export default function Contact({ initialMessage = "", enquiryLabel = "" }: { in
             required
             name="projectType"
             aria-label="Project type"
-            defaultValue={initialMessage ? "Business website" : ""}
+            defaultValue={initialProjectType}
             className="rounded-sm border border-line-grid bg-surface px-4 py-3 text-sm text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-amber"
           >
             <option value="" disabled>Project type</option>
