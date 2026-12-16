@@ -29,4 +29,4 @@ Check live links without sending a request or reserving a slot. On a test copy, 
 - The wording that distinguishes a request received from a slot confirmed.
 - A monitored contact route on the branch’s website if the scheduler is unavailable. Keep that fallback separate from the Google booking action.
 
-[Explore website design for therapy practices](/therapist-website-design). If you’d like help with a website project, share the two public links that lead to the wrong location. No patient information is needed.
+[Explore website design for therapy practices](/therapist-website-design). For help with your website, [tell us which two public links you want checked](/therapist-website-design?article=clinic-google-maps-booking-link#preview-request-form). No patient information is needed.
