@@ -3,6 +3,7 @@ title: "Where should a clinic’s Google Maps booking link go?"
 metaTitle: "Google Maps booking links for clinics with multiple locations"
 excerpt: "Test whether each clinic’s Google Maps listing opens the right branch and shows what happens before an appointment is confirmed."
 date: "2026-12-16"
+updated: "2026-12-18"
 tags: ["clinic-website", "appointment-booking"]
 ---
 
@@ -29,4 +30,6 @@ Check live links without sending a request or reserving a slot. On a test copy, 
 - The wording that distinguishes a request received from a slot confirmed.
 - A monitored contact route on the branch’s website if the scheduler is unavailable. Keep that fallback separate from the Google booking action.
 
-[Explore website design for therapy practices](/therapist-website-design). For help with your website, [tell us which two public links you want checked](/therapist-website-design?article=clinic-google-maps-booking-link#preview-request-form). No patient information is needed.
+Before you brief a developer, note the **expected branch**, the **branch actually shown**, and **the first screen where they differ**. If the correct branch opens and then switches after someone picks a visit type, say which choice triggers the switch. That helps separate a wrong listing link from a problem inside the scheduler. Use public URLs and a fictional scenario; you do not need to complete a booking.
+
+Planning a practice website update? [Request a free homepage preview](/therapist-website-design?article=clinic-google-maps-booking-link#preview-request-form). If Google Maps opens the wrong branch, paste the two public links into the **Short note**. Please don’t include patient information.
