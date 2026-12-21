@@ -3,7 +3,7 @@ title: "Private practice website checklist for a design brief you can test"
 metaTitle: "Private practice website checklist for a design brief"
 excerpt: "Turn your practice website checklist into an actionable brief. Test the first enquiry on a phone, assign content owners and prepare a homepage preview."
 articleCta: true
-updated: "2026-12-09"
+updated: "2026-12-21"
 date: "2026-11-21"
 tags: ["clinic-website", "psychology-practice", "web-design"]
 ---
@@ -74,6 +74,13 @@ Ask someone unfamiliar with the site to complete both tasks on a phone:
 - **Find the right person.** Start on a service page and identify a practitioner, their location and the languages they offer.
 - **Make contact.** Start on the home page, send a test request and check that the on-screen message matches what the team actually receives.
 
+**Check what people see when delivery is uncertain.** Use a fictional enquiry and a test inbox. Ask your designer to simulate these two cases on the test site:
+
+- **The form knows nothing was sent.** It says so, keeps the fields available for retry and shows a contact route the practice monitors, along with its hours.
+- **The request times out.** The form says it could not confirm delivery. If reception can check the inbox, offer that as the next step before the visitor sends the same enquiry again.
+
+Ask the tester what they think happened and what they would do next. If they think either screen means an appointment is booked, fix the wording before launch. Do not use patient information for the test.
+
 Also test with a keyboard. Check visible focus, clear field labels and errors that say what to fix. The [W3C’s accessibility design guidance](https://www.w3.org/WAI/tips/designing/) is a useful reference.
 
 ## Common questions
@@ -93,5 +100,3 @@ Send your existing website if you have one, a list of services and practitioners
 ## Planning a website for a psychology or therapy practice?
 
 [Request a free homepage preview for your practice](/therapist-website-design?article=clinic-website-checklist-private-practice#preview-request-form). Tell us whether you run a solo or group practice, where you see clients and how you handle enquiries now. The preview is a homepage concept for your practice, not a completed site or a booking system.
-
-[Request a homepage preview for your practice](/therapist-website-design?article=clinic-website-checklist-private-practice#preview-request-form). Include the decision you want the preview to illustrate.
