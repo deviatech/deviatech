@@ -49,6 +49,15 @@ export default function TherapistLanding({ content, fontClassName }: {
       <DeviaTechBrandSection content={content} />
       <ProcessSteps content={content} />
       <PackageCards content={content} />
+      {content.locale === "en" && (
+        <p className="mx-auto max-w-6xl px-6 pb-8 text-sm leading-7 text-[var(--tl-text-body)]">
+          Planning the budget for a psychology or therapy practice? Read our{" "}
+          <Link href="/blog/clinic-website-cost-private-practice" className="underline underline-offset-4">
+            clinic website cost guide
+          </Link>
+          {" "}to separate the build from recurring fees and optional support.
+        </p>
+      )}
       <LandingFaq content={content} />
       <PreviewRequestForm content={content} />
     </div>
